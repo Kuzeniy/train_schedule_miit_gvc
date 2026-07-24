@@ -1,0 +1,45 @@
+body { background: #f7f8fa; }
+.table th a { color: #fff; }
+.badge { font-weight: 400; letter-spacing: .5px; }
+
+/* Стили для чекбоксов дней недели в админке */
+.related-widget-wrapper .field-days_of_week {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.related-widget-wrapper .field-days_of_week label {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 4px 8px;
+    background: #f8f9fa;
+    border: 1px solid #dee2e6;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.related-widget-wrapper .field-days_of_week label:hover {
+    background: #e9ecef;
+}
+
+.related-widget-wrapper .field-days_of_week input[type="checkbox"] {
+    margin: 0;
+}
+
+.related-widget-wrapper .field-days_of_week input[type="checkbox"]:checked + label {
+    background: #0d6efd;
+    color: white;
+    border-color: #0d6efd;
+}
+
+/* Стили для datepicker */
+input[type="date"] {
+    cursor: pointer;
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator {
+    cursor: pointer;
+}
