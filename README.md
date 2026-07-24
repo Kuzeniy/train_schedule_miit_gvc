@@ -1,6 +1,6 @@
 # Расписание поездов
 
-Локальный монолит: Django 5 + PostgreSQL 15.
+Локальное приложение: Django 5 + PostgreSQL 15.
 
 ## Быстрый старт
 
@@ -16,13 +16,6 @@ python manage.py migrate
 python manage.py createsuperuser --role admin
 python manage.py runserver
 
-Открой http://127.0.0.1:8000/
+Откройте в браузере: http://127.0.0.1:8000/
 
-
----
-
-## 2. Пакет `config/`
-
-### `config/__init__.py`
-
-```python
+```
